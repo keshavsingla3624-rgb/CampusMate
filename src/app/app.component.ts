@@ -1,42 +1,39 @@
+
 import { Component } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+
 import {
   IonApp,
   IonSplitPane,
   IonMenu,
   IonContent,
   IonList,
-  IonListHeader,
-  IonNote,
-  IonMenuToggle,
   IonItem,
   IonIcon,
   IonLabel,
   IonRouterOutlet,
-  IonRouterLink,
+  IonMenuToggle,
+  IonHeader,
+  IonToolbar,
+  IonTitle
 } from '@ionic/angular';
+
 import { addIcons } from 'ionicons';
+
 import {
-  mailOutline,
-  mailSharp,
-  paperPlaneOutline,
-  paperPlaneSharp,
-  heartOutline,
-  heartSharp,
-  archiveOutline,
-  archiveSharp,
-  trashOutline,
-  trashSharp,
-  warningOutline,
-  warningSharp,
-  bookmarkOutline,
-  bookmarkSharp,
+  homeOutline,
+  peopleOutline,
+  calendarOutline,
+  walletOutline,
+  personOutline,
+  settingsOutline,
+  schoolOutline
 } from 'ionicons/icons';
 
 @Component({
   selector: 'app-root',
-  templateUrl: 'app.component.html',
-  styleUrls: ['app.component.scss'],
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss'],
   imports: [
     RouterLink,
     RouterLinkActive,
@@ -45,42 +42,36 @@ import {
     IonMenu,
     IonContent,
     IonList,
-    IonListHeader,
-    IonNote,
-    IonMenuToggle,
     IonItem,
     IonIcon,
     IonLabel,
-    IonRouterLink,
     IonRouterOutlet,
-  ],
+    IonMenuToggle,
+    IonHeader,
+    IonToolbar,
+    IonTitle
+  ]
 })
 export class AppComponent {
-  protected readonly appPages = [
-    { title: 'Inbox', url: '/folder/Inbox', icon: 'mail' },
-    { title: 'Outbox', url: '/folder/Outbox', icon: 'paper-plane' },
-    { title: 'Favorites', url: '/folder/Favorites', icon: 'heart' },
-    { title: 'Archived', url: '/folder/Archived', icon: 'archive' },
-    { title: 'Trash', url: '/folder/Trash', icon: 'trash' },
-    { title: 'Spam', url: '/folder/Spam', icon: 'warning' },
+
+  appPages = [
+    { title: 'Dashboard', url: '/dashboard', icon: 'home' },
+    { title: 'Students', url: '/students', icon: 'people' },
+    { title: 'Attendance', url: '/attendance', icon: 'calendar' },
+    { title: 'Fees', url: '/fees', icon: 'wallet' },
+    { title: 'Profile', url: '/profile', icon: 'person' },
+    { title: 'Settings', url: '/settings', icon: 'settings' }
   ];
-  protected readonly labels = ['Family', 'Friends', 'Notes', 'Work', 'Travel', 'Reminders'];
+
   constructor() {
     addIcons({
-      mailOutline,
-      mailSharp,
-      paperPlaneOutline,
-      paperPlaneSharp,
-      heartOutline,
-      heartSharp,
-      archiveOutline,
-      archiveSharp,
-      trashOutline,
-      trashSharp,
-      warningOutline,
-      warningSharp,
-      bookmarkOutline,
-      bookmarkSharp,
+      homeOutline,
+      peopleOutline,
+      calendarOutline,
+      walletOutline,
+      personOutline,
+      settingsOutline,
+      schoolOutline
     });
   }
 }

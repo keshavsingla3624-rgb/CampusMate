@@ -1,0 +1,74 @@
+
+<ion-header>
+  <ion-toolbar color="light">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>My Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-container">
+
+    <div class="profile-card">
+
+      <div class="profile-avatar">R</div>
+
+      <h1>{{ student.name }}</h1>
+      <p>Student ID: {{ student.id }}</p>
+      <span>Active Student</span>
+
+    </div>
+
+    <h2>Personal Information</h2>
+
+    <div class="details-card">
+
+      <div class="detail-row">
+        <label>Full Name</label>
+        <strong>{{ student.name }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <label>Student ID</label>
+        <strong>{{ student.id }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <label>Email Address</label>
+        <strong>{{ student.email }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <label>Phone Number</label>
+        <strong>{{ student.phone }}</strong>
+      </div>
+
+    </div>
+
+    <h2>Academic Information</h2>
+
+    <div class="details-card">
+
+      <div class="detail-row">
+        <label>Course</label>
+        <strong>{{ student.course }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <label>Year</label>
+        <strong>{{ student.year }}</strong>
+      </div>
+
+      <div class="detail-row">
+        <label>Institution</label>
+        <strong>{{ student.college }}</strong>
+      </div>
+
+    </div>
+
+  </div>
+
+</ion-content>

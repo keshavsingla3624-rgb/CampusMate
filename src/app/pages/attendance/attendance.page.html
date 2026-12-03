@@ -1,0 +1,73 @@
+
+<ion-header>
+  <ion-toolbar color="light">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Attendance</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-container">
+
+    <h1>Attendance Overview</h1>
+    <p class="subtitle">Check your attendance record.</p>
+
+    <div class="percentage-card">
+      <p>Overall Attendance</p>
+      <h1>{{ attendancePercentage }}%</h1>
+      <div class="progress">
+        <div class="progress-fill"
+          [style.width.%]="attendancePercentage">
+        </div>
+      </div>
+      <span>Academic Year 2026-27</span>
+    </div>
+
+    <div class="attendance-stats">
+
+      <div class="attendance-box present">
+        <h2>{{ presentDays }}</h2>
+        <p>Present Days</p>
+      </div>
+
+      <div class="attendance-box absent">
+        <h2>{{ absentDays }}</h2>
+        <p>Absent Days</p>
+      </div>
+
+      <div class="attendance-box total">
+        <h2>{{ totalDays }}</h2>
+        <p>Total Days</p>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">Attendance Summary</h2>
+
+    <div class="summary-card">
+      <div class="summary-row">
+        <span>Present</span>
+        <strong>{{ presentDays }} Days</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Absent</span>
+        <strong>{{ absentDays }} Days</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Total Working Days</span>
+        <strong>{{ totalDays }} Days</strong>
+      </div>
+    </div>
+
+    <div class="notice">
+      Your attendance is above the required 75%.
+    </div>
+
+  </div>
+
+</ion-content>

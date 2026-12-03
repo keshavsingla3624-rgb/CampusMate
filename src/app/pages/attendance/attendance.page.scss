@@ -1,0 +1,110 @@
+
+.page-container {
+  padding: 22px;
+  background: #f5f7fc;
+  min-height: 100%;
+}
+
+h1 {
+  color: #26344d;
+  font-size: 23px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 13px;
+}
+
+.percentage-card {
+  background: linear-gradient(120deg, #3159b7, #6388e8);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin: 22px 0;
+}
+
+.percentage-card p {
+  font-size: 14px;
+}
+
+.percentage-card h1 {
+  color: white;
+  font-size: 38px;
+}
+
+.progress {
+  height: 9px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.percentage-card span {
+  display: block;
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+.attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.attendance-box {
+  background: white;
+  padding: 18px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.attendance-box h2 {
+  font-size: 25px;
+}
+
+.attendance-box p {
+  font-size: 12px;
+  color: #777;
+}
+
+.present h2 { color: #15985b; }
+.absent h2 { color: #e05252; }
+.total h2 { color: #3159b7; }
+
+.section-title {
+  margin-top: 25px;
+  font-size: 18px;
+}
+
+.summary-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+.summary-row:last-child {
+  border-bottom: none;
+}
+
+.notice {
+  background: #e0f7e9;
+  color: #167b49;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+}

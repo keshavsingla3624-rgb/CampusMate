@@ -1,0 +1,82 @@
+
+<ion-header>
+  <ion-toolbar color="light">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Settings</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-container" [class.dark-mode]="darkMode">
+
+    <h1>App Settings</h1>
+    <p class="subtitle">Manage your application preferences.</p>
+
+    <h2>Preferences</h2>
+
+    <div class="settings-card">
+
+      <div class="setting-row">
+        <div>
+          <h3>Dark Mode</h3>
+          <p>Change application appearance.</p>
+        </div>
+
+        <input
+          type="checkbox"
+          [checked]="darkMode"
+          (change)="toggleDarkMode()">
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <h3>Notifications</h3>
+          <p>Receive important updates.</p>
+        </div>
+
+        <input
+          type="checkbox"
+          [checked]="notifications"
+          (change)="toggleNotifications()">
+      </div>
+
+    </div>
+
+    <h2>Account</h2>
+
+    <div class="settings-card">
+
+      <div class="setting-row">
+        <div>
+          <h3>Account Information</h3>
+          <p>View your student account.</p>
+        </div>
+        <span>›</span>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <h3>Privacy Policy</h3>
+          <p>Application privacy information.</p>
+        </div>
+        <span>›</span>
+      </div>
+
+    </div>
+
+    <h2>About Application</h2>
+
+    <div class="about-card">
+      <div class="about-logo">🎓</div>
+      <h3>CampusMate</h3>
+      <p>Student Management System</p>
+      <p>Version 1.0</p>
+      <p>Developed for CAP 918 CA3 Project.</p>
+    </div>
+
+  </div>
+
+</ion-content>

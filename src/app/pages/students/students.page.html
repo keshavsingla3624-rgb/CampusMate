@@ -1,0 +1,51 @@
+
+<ion-header>
+  <ion-toolbar color="light">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Students</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-container">
+
+    <h1>Student Management</h1>
+    <p class="subtitle">View and search student records.</p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search by name or ID..."
+        [(ngModel)]="searchText">
+    </div>
+
+    <div class="student-count">
+      Total Students: {{ filteredStudents.length }}
+    </div>
+
+    <div class="student-card" *ngFor="let student of filteredStudents">
+
+      <div class="student-avatar">
+        {{ student.name.charAt(0) }}
+      </div>
+
+      <div class="student-details">
+        <h3>{{ student.name }}</h3>
+        <p>Student ID: {{ student.id }}</p>
+        <p>{{ student.course }} | {{ student.year }}</p>
+      </div>
+
+      <span class="status">Active</span>
+
+    </div>
+
+    <div class="empty-message" *ngIf="filteredStudents.length === 0">
+      No students found.
+    </div>
+
+  </div>
+
+</ion-content>

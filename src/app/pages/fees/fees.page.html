@@ -1,0 +1,67 @@
+
+<ion-header>
+  <ion-toolbar color="light">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Fees</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-container">
+
+    <h1>Fee Management</h1>
+    <p class="subtitle">View your academic fee details.</p>
+
+    <div class="total-card">
+      <p>Total Course Fees</p>
+      <h1>₹{{ totalFees | number }}</h1>
+      <span>Academic Year 2026-27</span>
+    </div>
+
+    <div class="fee-stats">
+
+      <div class="fee-box">
+        <h2>₹{{ paidFees | number }}</h2>
+        <p>Paid Fees</p>
+      </div>
+
+      <div class="fee-box">
+        <h2>₹{{ pendingFees | number }}</h2>
+        <p>Pending Fees</p>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">Payment Details</h2>
+
+    <div class="payment-card">
+
+      <div class="payment-row">
+        <span>First Installment</span>
+        <strong>₹20,000</strong>
+      </div>
+
+      <div class="payment-row">
+        <span>Second Installment</span>
+        <strong>₹15,000</strong>
+      </div>
+
+      <div class="payment-row">
+        <span>Third Installment</span>
+        <strong>₹15,000</strong>
+      </div>
+
+    </div>
+
+    <div class="pending-notice">
+      <h3>Pending Amount</h3>
+      <h2>₹{{ pendingFees | number }}</h2>
+      <p>Please clear your pending fees before the due date.</p>
+    </div>
+
+  </div>
+
+</ion-content>
